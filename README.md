@@ -8,9 +8,7 @@
   </a>
   <br>
   I'm a 22-year-old Software Engineer | Apple Vision Pro • AR/VR • Full-Stack. <br>
-  🌆 Living in Perth, Western Australia. <br><br>
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&cover_image=true&theme=spotify-embed&show_offline=false&interchange=false&profanity=true&bar_color_cover=true&mode=dark" alt=""/></a>
-
+  🌆 Living in Perth, Western Australia. <br>
   <picture>
     <img src="koi/koi.gif" width="256" alt="My koi" />
   </picture>
@@ -100,5 +98,7 @@
   </picture>&nbsp;
   <picture>
     <img src="https://img.shields.io/badge/EasyEDA-1765F6?style=flat&logo=easyeda&logoColor=white" style="height: 24px"/>
-  </picture>
+  </picture> <br>
+  
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&cover_image=true&theme=spotify-embed&show_offline=false&interchange=false&profanity=true&bar_color_cover=true&mode=dark" alt=""/></a>
 </div>
