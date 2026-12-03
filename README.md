@@ -1,6 +1,8 @@
 <h1 align='left'>HELLO WORLD 👋</h1>
 
-<div align='center'>
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&cover_image=true&theme=spotify-embed&show_offline=false&interchange=false&profanity=true&bar_color_cover=true&mode=dark" alt="" width="350" align="right"/></a>
+
+<div align='left'>
   <h3>I'm Ruben Panzich</h3>
   <picture><img src="https://api.visitorbadge.io/api/VisitorHit?user=Rubeanie&repo=github-visitors-badge&style=flat&countColor=ffffff" style="height: 24px;"></picture>&nbsp;
   <a href="https://www.ruben-p.com">
@@ -9,9 +11,14 @@
   <br>
   I'm a 22-year-old Software Engineer | Apple Vision Pro • AR/VR • Full-Stack. <br>
   🌆 Living in Perth, Western Australia. <br>
+</div>
+
+<br clear="right"/>
+
+<div align='center'>
   <picture>
     <img src="koi/koi.gif" width="256" alt="My koi" />
-  </picture>
+  </picture> <br>
 
   <h2>⚒ My Development Toolbelt</h2>
 
@@ -98,7 +105,5 @@
   </picture>&nbsp;
   <picture>
     <img src="https://img.shields.io/badge/EasyEDA-1765F6?style=flat&logo=easyeda&logoColor=white" style="height: 24px"/>
-  </picture> <br>
-  
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=rubeanie&cover_image=true&theme=spotify-embed&show_offline=false&interchange=false&profanity=true&bar_color_cover=true&mode=dark" alt=""/></a>
+  </picture>
 </div>
