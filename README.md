@@ -15,7 +15,7 @@
 
 <div align='center'>
   <picture>
-    <img src="koi/koi.gif" width="100%" alt="My koi" /> <!-- width="100%" -->
+    <img src="koi/koi.gif" width="100%" alt="My koi" />
   </picture>
 
   <h2>⚒ My Development Toolbelt</h2>
